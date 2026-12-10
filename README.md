@@ -214,6 +214,7 @@ Happy Coding! 🚀
 | [0127-word-ladder](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
 | [1386-cinema-seat-allocation](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -247,6 +248,7 @@ Happy Coding! 🚀
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
 |  |
