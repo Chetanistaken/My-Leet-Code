@@ -159,6 +159,7 @@ Happy Coding! 🚀
 | [0135-candy](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [0486-predict-the-winner](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0835-image-overlap) |
@@ -215,6 +216,7 @@ Happy Coding! 🚀
 | [0128-longest-consecutive-sequence](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [1386-cinema-seat-allocation](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -344,6 +346,7 @@ Happy Coding! 🚀
 | [0127-word-ladder](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [0940-distinct-subsequences-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0940-distinct-subsequences-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -455,6 +458,7 @@ Happy Coding! 🚀
 | [0124-binary-tree-maximum-path-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [0486-predict-the-winner](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0940-distinct-subsequences-ii) |
@@ -582,6 +586,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 ## Segment Tree
 |  |
 | ------- |
@@ -693,6 +698,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -833,4 +839,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0022-generate-parentheses) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
