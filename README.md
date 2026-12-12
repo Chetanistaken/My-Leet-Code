@@ -220,6 +220,7 @@ Happy Coding! 🚀
 | [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0140-word-break-ii) |
+| [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [1386-cinema-seat-allocation](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -255,6 +256,7 @@ Happy Coding! 🚀
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
+| [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
 |  |
@@ -426,6 +428,7 @@ Happy Coding! 🚀
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -853,4 +856,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
