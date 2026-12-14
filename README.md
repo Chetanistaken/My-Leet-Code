@@ -260,6 +260,7 @@ Happy Coding! 🚀
 | [0138-copy-list-with-random-pointer](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0143-reorder-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
 |  |
@@ -316,6 +317,7 @@ Happy Coding! 🚀
 | [0025-reverse-nodes-in-k-group](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0143-reorder-list) |
 | [0486-predict-the-winner](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
@@ -434,6 +436,7 @@ Happy Coding! 🚀
 | [0088-merge-sorted-array](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0143-reorder-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -504,6 +507,7 @@ Happy Coding! 🚀
 | [0085-maximal-rectangle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0143-reorder-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0143-reorder-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Greedy
 |  |
