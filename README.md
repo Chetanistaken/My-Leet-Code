@@ -173,6 +173,7 @@ Happy Coding! 🚀
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2295-replace-elements-in-an-array](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2295-replace-elements-in-an-array) |
@@ -484,6 +485,7 @@ Happy Coding! 🚀
 | [1563-stone-game-v](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1872-stone-game-viii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Chetanistaken/My-Leet-Code/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -691,6 +693,7 @@ Happy Coding! 🚀
 | [0085-maximal-rectangle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0130-surrounded-regions) |
 | [0835-image-overlap](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0835-image-overlap) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Minimax
 |  |
 | ------- |
