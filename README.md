@@ -224,6 +224,7 @@ Happy Coding! 🚀
 | [0140-word-break-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
 | [1386-cinema-seat-allocation](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -262,6 +263,7 @@ Happy Coding! 🚀
 | [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Chetanistaken/My-Leet-Code/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
 |  |
@@ -888,4 +890,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0278-first-bad-version) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
