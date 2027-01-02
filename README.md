@@ -161,6 +161,7 @@ Happy Coding! 🚀
 | [0137-single-number-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0486-predict-the-winner](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0835-image-overlap) |
@@ -225,6 +226,7 @@ Happy Coding! 🚀
 | [0141-linked-list-cycle](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [1386-cinema-seat-allocation](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -287,6 +289,7 @@ Happy Coding! 🚀
 | [0070-climbing-stairs](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0096-unique-binary-search-trees) |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0486-predict-the-winner](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0836-rectangle-overlap) |
@@ -867,6 +870,7 @@ Happy Coding! 🚀
 ## Geometry
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
 | [0836-rectangle-overlap](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Chetanistaken/My-Leet-Code/tree/master/1401-circle-and-rectangle-overlapping) |
 ## DP on Trees
@@ -907,4 +911,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0146-lru-cache) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Chetanistaken/My-Leet-Code/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
